@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Допуски толщины листа · ГОСТ 19903–2015</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#142d40;background:#eef2f5}*{box-sizing:border-box}body{margin:0}main{max-width:1000px;margin:auto;padding:48px 24px}header{margin-bottom:30px}.eyebrow{font-size:14px;color:#476378;font-weight:650;letter-spacing:.08em}h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:12px 0}p{color:#516779}section{background:white;border:1px solid #d6e0e7;border-radius:20px;padding:28px;margin:20px 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}label,legend{font-weight:650}input[type=text]{display:block;width:100%;margin-top:8px;padding:14px 16px;font:inherit;font-size:24px;color:#142d40;border:1px solid #b2c4d2;border-radius:10px}input:focus{outline:3px solid #b9dbe9;border-color:#147d9b}fieldset{border:0;padding:0;margin:24px 0 0}.choices{display:flex;gap:12px;margin-top:8px}.choices label{padding:12px 16px;border:1px solid #c8d6df;border-radius:10px;cursor:pointer;flex:1}.choices label:has(input:checked){background:#e8f5f8;border-color:#14809b}input[type=radio]{accent-color:#147d9b;margin-right:8px}.result{background:#112e42;color:white}.result p{color:#c3d5e0}.result h2{font-size:17px;font-weight:500;margin:0 0 18px}.numbers{display:grid;grid-template-columns:1fr 1fr;gap:20px}.number{font-size:clamp(32px,6vw,48px);font-weight:650;letter-spacing:-.03em}.plus{color:#73e0cd}.minus{color:#a7cdff}.caption{font-size:14px;color:#c3d5e0}.range{border-top:1px solid #365364;margin-top:24px;padding-top:20px;font-size:20px}.range strong{color:#fff}.meta{font-size:14px}.notice{padding:14px;background:#fff2d6;color:#644711;border-radius:10px;margin-top:18px;font-size:14px}.error{font-size:20px;color:#ffdd9e}summary{cursor:pointer;font-weight:650}details p,li{font-size:14px}button{background:#e5f1f5;color:#164e62;border:0;border-radius:8px;padding:10px 15px;font:inherit;cursor:pointer;margin-top:18px}button:hover{background:#d1e8f0}button:focus-visible,summary:focus-visible{outline:3px solid #14809b}footer{font-size:14px;color:#607588}.table-wrap{overflow:auto;margin-top:18px}table{border-collapse:collapse;font-size:14px;white-space:nowrap;width:100%}td,th{border:1px solid #c8d6df;padding:8px;text-align:center}th{background:#eef4f7}.active{background:#d6f1e9;font-weight:bold} [hidden]{display:none!important}@media(max-width:600px){main{padding:24px 16px}section{padding:20px}.fields{grid-template-columns:1fr}.choices{flex-direction:column}}
+</style>
+<main>
+<header><div class="eyebrow">ГОСТ 19903–2015 · ТАБЛИЦА 3</div><h1>Допуски толщины листа</h1><p>Введите размеры проката — получите предельные отклонения и допустимую фактическую толщину.</p></header>
+<section aria-label="Размеры и точность"><div class="fields"><label for="thickness">Толщина, мм<input id="thickness" type="text" inputmode="decimal" value="5" autocomplete="off" aria-describedby="limits"></label><label for="width">Ширина, мм<input id="width" type="text" inputmode="decimal" value="1500" autocomplete="off" aria-describedby="limits"></label></div><p id="limits" class="meta">Толщина: 0,40–25,00 мм · Ширина: 500–3000 мм. Можно вводить запятую или точку.</p><fieldset><legend>Точность изготовления по толщине</legend><div class="choices"><label><input type="radio" name="accuracy" value="0">А — повышенная</label><label><input type="radio" name="accuracy" value="1" checked>Б — нормальная</label></div></fieldset></section>
+<section class="result" aria-live="polite" aria-atomic="true"><h2 id="result-title">Предельные отклонения</h2><div id="success"><div class="numbers"><div><div class="caption">Максимум в плюс</div><div class="number plus" id="plus"></div></div><div><div class="caption">Максимум в минус</div><div class="number minus" id="minus"></div></div></div><div class="range">Допустимая толщина: <strong id="range"></strong></div><p class="meta" id="selection"></p><button id="copy" type="button">Скопировать результат</button><span id="copied" class="meta" role="status"></span></div><div id="error" class="error" hidden></div></section>
+<div id="footnote" class="notice" hidden>Примечание 1 таблицы: для толщин свыше 12,70 до 15,00 мм включительно и свыше 15,00 до 25,00 мм включительно допуски установлены для листов и горячекатаных рулонов шириной до 2500 мм включительно. Для листов из рулонов, изготовляемых полистно, применяется таблица 4 — она в этот калькулятор не включена.</div>
+<section><details><summary>Как читается таблица</summary><p>Источник данных — приложенное изображение таблицы 3 ГОСТ 19903–2015 «Предельные отклонения по толщине проката, изготовляемого в листах и рулонах». Калькулятор воспроизводит эту таблицу; актуальность редакции стандарта отдельно не проверялась.</p><ul><li>Первый диапазон толщины включает 0,40 и 0,50 мм. В следующих диапазонах нижняя граница не включена, верхняя включена: например, 5,50 мм относится к строке «свыше 3,90 до 5,50».</li><li>Ширина 750 мм относится к первому столбцу, 1000 мм — ко второму, 1500 мм — к третьему.</li><li>Знак ± означает одинаковое отклонение в обе стороны. Несимметричные допуски считаются отдельно.</li><li>Прочерк означает, что показатель не нормирован, но может быть согласован при принятии заказа. Значение не подбирается из соседней ячейки.</li><li>За пределами таблицы расчёт не выполняется.</li></ul></details></section>
+<section><details id="source-table"><summary>Все значения таблицы 3</summary><p class="meta">В ячейках: допуск А / допуск Б, мм. Текущая ячейка выделена.</p><div class="table-wrap" id="table"></div></details></section><footer>Все размеры и результаты указаны в миллиметрах. Работает локально, без подключения к интернету.</footer>
+</main>
+<script>
+// В каждой строке — верхняя граница толщины и допуски по семи диапазонам ширины.
+// Число: симметричный допуск. Пара [плюс, модуль минуса]: несимметричный.
+const DATA=[
+[.5,[[.05,.07]]],
+[.6,[[.06,.08]]],
+[.75,[[.07,.09],[.07,.09]]],
+[.9,[[.08,.10],[.08,.10],[.12,.15]]],
+[1.1,[[.09,.11],[.09,.12],[.12,.15]]],
+[1.2,[[.10,.12],[.11,.13],[.12,.15]]],
+[1.3,[[.11,.13],[.12,.14],[.12,.15]]],
+[1.4,[[.11,.14],[.12,.15],[.12,.18]]],
+[1.6,[[.12,.15],[.13,.15],[.13,.18]]],
+[1.8,[[.13,.15],[.14,.17],[.14,.18]]],
+[2,[[.14,.16],[.15,.17],[.16,.18],[.17,.20]]],
+[2.2,[[.15,.17],[.16,.18],[.17,.19],[.18,.20]]],
+[2.5,[[.16,.18],[.17,.19],[.18,.20],[.19,.21]]],
+[3,[[.17,.19],[.18,.20],[.19,.21],[.20,.22],[.23,.25]]],
+[3.5,[[.18,.20],[.19,.21],[.20,.22],[.22,.24],[.26,.29]]],
+[3.9,[[.20,.22],[.21,.23],[.22,.24],[.24,.26],[.28,.31]]],
+[5.5,[[[.10,.40],[.20,.40]],[[.15,.40],[.30,.40]],[[.10,.50],[.30,.50]],[[.20,.50],[.40,.50]],[[.25,.50],[.45,.50]]]],
+[7.5,[[[0,.50],[.10,.50]],[[.10,.60],[.20,.60]],[[.10,.60],[.25,.60]],[[.20,.60],[.40,.60]],[[.25,.60],[.45,.60]]]],
+[10,[[[0,.80],[.10,.80]],[[.10,.80],[.20,.80]],[[.20,.80],[.30,.80]],[[.20,.80],[.35,.80]],[[.25,.80],[.45,.80]],[[.50,.80],[.60,.80]]]],
+[12.7,[[[0,.80],[.20,.80]],[[.10,.80],[.20,.80]],[[.20,.80],[.30,.80]],[[.30,.80],[.40,.80]],[[.35,.80],[.50,.80]],[[.60,.80],[.70,.80]],[[.90,.80],[1,.80]]]],
+[15,[[[.15,.80],[.20,.80]],[[.15,.80],[.25,.80]],[[.25,.80],[.35,.80]],[[.35,.80],[.40,.80]],[[.40,.80],[.55,.80]],[[.65,.80],.80],[.80,[1,.90]]]],
+[25,[[[.20,.90],[.20,.90]],[[.20,.90],[.25,.90]],[[.25,.90],[.35,.90]],[[.35,.90],[.45,.90]],[[.50,.90],[.60,.90]],[[.70,.90],.90],[.90,[1,.90]]]]
+];
+const WIDTHS=[750,1000,1500,2000,2300,2700,3000];
+const fmt=n=>n.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2});
+const $=id=>document.getElementById(id);
+function parse(s){s=s.trim();return /^(?:\d+(?:[.,]\d*)?|[.,]\d+)$/.test(s)?Number(s.replace(',','.')):NaN;}
+function lookup(t,w,a){if(!Number.isFinite(t)||!Number.isFinite(w))return {error:'Введите толщину и ширину числами.'};if(t<.4||t>25||w<500||w>3000)return {error:'Размеры вне таблицы: толщина 0,40–25,00 мм, ширина 500–3000 мм.'};const r=DATA.findIndex(x=>t<=x[0]),c=WIDTHS.findIndex(x=>w<=x),v=DATA[r][1][c]?.[a];if(v===undefined)return {r,c,error:'Допуск не нормирован (прочерк в таблице). Его можно согласовать при принятии заказа.'};const [plus,minus]=Array.isArray(v)?v:[v,v];return {r,c,plus,minus,min:t-minus,max:t+plus};}
+let copyText='';
+function update(){const t=parse($('thickness').value),w=parse($('width').value),a=Number(document.querySelector('[name=accuracy]:checked').value),v=lookup(t,w,a);$('success').hidden=!!v.error;$('error').hidden=!v.error;$('error').textContent=v.error||'';$('footnote').hidden=!(t>12.7&&t<=25);document.querySelectorAll('td.active').forEach(el=>el.classList.remove('active'));if(v.r!==undefined)document.querySelector(`[data-cell="${v.r}-${v.c}"]`)?.classList.add('active');$('copied').textContent='';if(v.error)return;$('plus').textContent='+'+fmt(v.plus)+' мм';$('minus').textContent='−'+fmt(v.minus)+' мм';$('range').textContent=fmt(v.min)+'–'+fmt(v.max)+' мм';const tr=v.r===0?'от 0,40 до 0,50 включительно':`свыше ${fmt(DATA[v.r-1][0])} до ${fmt(DATA[v.r][0])} включительно`,wr=v.c===0?'от 500 до 750 включительно':`свыше ${WIDTHS[v.c-1]} до ${WIDTHS[v.c]} включительно`;$('selection').textContent=`Строка: ${tr} мм. Ширина: ${wr} мм. Точность ${a===0?'А':'Б'}.`;copyText=`ГОСТ 19903–2015, таблица 3. Лист ${fmt(t)} × ${fmt(w)} мм, точность ${a===0?'А':'Б'}. Допуски: +${fmt(v.plus)} / −${fmt(v.minus)} мм. Допустимая толщина: ${fmt(v.min)}–${fmt(v.max)} мм.`;if(t>12.7)copyText+=' См. примечание 1 таблицы: для листов из рулонов, изготовляемых полистно, применяется таблица 4; для горячекатаных рулонов ширина до 2500 мм включительно.';}
+function cell(v){return v===undefined?'—':Array.isArray(v)?`+${fmt(v[0])} / −${fmt(v[1])}`:'±'+fmt(v);}
+$('table').innerHTML='<table><thead><tr><th>Толщина, мм</th>'+WIDTHS.map((w,i)=>`<th>${i?'Св. '+WIDTHS[i-1]:'От 500'} до ${w}</th>`).join('')+'</tr></thead><tbody>'+DATA.map((row,r)=>`<tr><th>${r?'Св. '+fmt(DATA[r-1][0]):'От 0,40'} до ${fmt(row[0])}</th>`+WIDTHS.map((_,c)=>`<td data-cell="${r}-${c}">${cell(row[1][c]?.[0])}<br>${cell(row[1][c]?.[1])}</td>`).join('')+'</tr>').join('')+'</tbody></table>';
+document.querySelectorAll('input').forEach(el=>el.addEventListener('input',update));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(copyText);$('copied').textContent=' Скопировано';}catch{window.prompt('Скопируйте результат:',copyText);}});update();
+</script>
+</html>
+
